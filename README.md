@@ -106,4 +106,4 @@ Released under the [MIT License](LICENSE).
 
 ## Author
 
-**Muhammad Azan ** ·
+**Muhammad Azan** ·
